@@ -4,6 +4,8 @@ First install the latest version of Blackrack’s volumetric clouds mod. Then ju
 
 Then download the RealVolumetrics.zip file and extract it, and place the RealVolumetrics file into your Gamedata folder.
 
+Make sure the folder in GameData is called RealVolumetrics, if not, rename it
+
 Load into the game,and enjoy!
 
 NOTE: You won’t see the atmosphere and clouds from the main menu, this is normal
